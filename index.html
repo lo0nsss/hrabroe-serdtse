@@ -519,7 +519,10 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 34px;background:var(
         </div>
         <div class="map-frame">
           <div class="map-fallback">Карта загружается…</div>
-          <iframe title="Храброе Сердце на Яндекс.Картах — Гродно, ул. Ленина, 30" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://yandex.by/map-widget/v1/?ll=23.830500%2C53.683900&mode=search&oid=21285713200&ol=biz&z=17"></iframe>
+          <a href="https://yandex.by/maps/org/khrabroye_serdtse/21285713200/" target="_blank" rel="noopener" class="map-fallback" aria-label="Открыть карту в Яндекс.Картах">
+        <img src="https://maps-proxy-static.gcdn.co/static-map?size=960x420&z=16&pt=23.8249,53.6884,pm2rdm" alt="Карта: Гродно, ул. Ленина 30" loading="lazy" onerror="this.parentElement.classList.add('map-noimg')">
+        <span class="map-overlay"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Гродно, ул. Ленина, 30 — открыть в Яндекс.Картах</span>
+      </a>
         </div>
       </div>
       <div class="c-card rv">
@@ -679,7 +682,7 @@ footer.site{border-top:1px solid var(--line);padding:56px 0 34px;background:var(
     okBox.style.display='block';
     okBox.textContent='Спасибо, '+name.value.trim()+'! Открываем мессенджер — подтвердите отправку, и мастер свяжется с вами.';
     window.open('tg://resolve?domain='+TG_USER+'&text='+text,'_blank');
-    setTimeout(function(){window.open('https://t.me/'+TG_USER+'?text='+text,'_blank')},600);
+    setTimeout(function(){window.open('viber://chat?number=%2B375298802222'+TG_USER+'?text='+text,'_blank')},600);
     e.target.reset();
   });
 
